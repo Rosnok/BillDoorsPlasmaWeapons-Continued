@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<loadFolders>
+	<v1.6>
+		<li>/</li>
+		<li IfModActive="CETeam.CombatExtendedGuns">CEguns</li>
+		<li IfModNotActive="CETeam.CombatExtended">1.5/Vanilla</li>
+		<li IfModActive="CETeam.CombatExtended">1.5/CombatExtended</li>
+		<li IfModActive="issaczhuang.muzzleflash">1.5/MuzzleFlash</li>
+	</v1.6>
+</loadFolders>
