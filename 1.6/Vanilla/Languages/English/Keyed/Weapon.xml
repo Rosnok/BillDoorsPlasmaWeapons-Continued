@@ -7,6 +7,8 @@
 	<BDP_SiphonDisabledDesc>The siphon mode is currently unavailable. This is mostly due to no lizion tank is found on user's apparels, the tank is empty, or your weapon's magazine is empty. (You need ammo in magazine to fire. this is a CE restriction that is hard to circumvent)\n\nIf siphon is disabled when it should be available, press reconnect.</BDP_SiphonDisabledDesc>
 	<BDP_SiphonReconnect>Reconnect</BDP_SiphonReconnect>
 	<BDP_SiphonReconnectDesc>Forces another search of available tanks.</BDP_SiphonReconnectDesc>
+	<BDP_SiphonVanilla>Siphon</BDP_SiphonVanilla>
+	<BDP_SiphonDiscVanilla>Siphons lizion from worn tank to the equipped weapon</BDP_SiphonDiscVanilla>
 
 	<BDP_FlammerHot>Hot mode</BDP_FlammerHot>
 	<BDP_FlammerCold>Cold mode</BDP_FlammerCold>

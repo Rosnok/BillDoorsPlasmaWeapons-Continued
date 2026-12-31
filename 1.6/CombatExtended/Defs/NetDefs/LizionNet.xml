@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
-	<DesignatorDropdownGroupDef>
-		<defName>Group_BDP_Lizionpipe</defName>
-		<label>lizion pipes</label>
-	</DesignatorDropdownGroupDef>
 
 	<PipeSystem.PipeNetDef>
 		<defName>BDP_LizionNetwork</defName>
@@ -20,7 +16,7 @@
 		</pipeDefs>
 		<designator>
 			<deconstructIconPath>Things/Building/BDP_LizionPipe_Icon_Deconstruct</deconstructIconPath>
-			<designationCategoryDef>BDP_Lizion</designationCategoryDef>
+			<designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef>
 		</designator>
 		<overlayOptions>
 			<overlayColor>(149, 99, 60)</overlayColor>
@@ -46,7 +42,6 @@
 			</damageData>
 		</graphicData>
 		<uiIconPath>Things/Building/BDP_LizionPipe_Icon</uiIconPath>
-		<designatorDropdown>Group_BDP_Lizionpipe</designatorDropdown>
 		<building>
 			<ai_chillDestination>false</ai_chillDestination>
 			<isInert>true</isInert>
@@ -64,7 +59,7 @@
 			<WorkToBuild>70</WorkToBuild>
 			<Flammability>1.0</Flammability>
 		</statBases>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
+		<drawStyleCategory>Conduits</drawStyleCategory>
 		<costList>
 			<Silver>1</Silver>
 			<Steel>1</Steel>
@@ -91,7 +86,7 @@
 		<neverMultiSelect>true</neverMultiSelect>
 		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-		<designationCategory>BDP_Lizion</designationCategory>
+		<designationCategory>VCHE_PipeNetworks</designationCategory>
 		<constructEffect>ConstructMetal</constructEffect>
 		<clearBuildingArea>false</clearBuildingArea>
 		<researchPrerequisites>
@@ -113,9 +108,11 @@
 			<linkFlags>
 				<li>Custom10</li>
 			</linkFlags>
+			<damageData>
+				<rect>(0,0.35,1,0.3)</rect>
+			</damageData>
 		</graphicData>
 		<uiIconPath>Things/Building/BDP_LizionPipe_Icon_Underground</uiIconPath>
-		<designatorDropdown>Group_BDP_Lizionpipe</designatorDropdown>
 		<building>
 			<ai_chillDestination>false</ai_chillDestination>
 			<isInert>true</isInert>
@@ -123,6 +120,10 @@
 			<blueprintGraphicData>
 				<texPath>Things/Building/BDP_LizionPipe_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
+			<ai_neverTrashThis>true</ai_neverTrashThis>
+			<isTargetable>false</isTargetable>
+			<expandHomeArea>false</expandHomeArea>
+			<canBeDamagedByAttacks>false</canBeDamagedByAttacks>
 		</building>
 		<drawerType>MapMeshOnly</drawerType>
 		<altitudeLayer>Conduits</altitudeLayer>
@@ -133,7 +134,7 @@
 			<WorkToBuild>240</WorkToBuild>
 			<Flammability>0</Flammability>
 		</statBases>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
+		<drawStyleCategory>Conduits</drawStyleCategory>
 		<costList>
 			<Silver>1</Silver>
 			<Steel>4</Steel>
@@ -160,7 +161,7 @@
 		<neverMultiSelect>true</neverMultiSelect>
 		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-		<designationCategory>BDP_Lizion</designationCategory>
+		<designationCategory>VCHE_PipeNetworks</designationCategory>
 		<constructEffect>ConstructMetal</constructEffect>
 		<clearBuildingArea>false</clearBuildingArea>
 		<researchPrerequisites>

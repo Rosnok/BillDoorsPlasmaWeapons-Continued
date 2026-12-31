@@ -61,7 +61,6 @@
 						<netCount>5</netCount>
 					</li>
 				</results>
-				<soundAmbient>ChemfuelFiredGenerator_Ambience</soundAmbient>
 				<notWorkingKey>BDP_CantRefine</notWorkingKey>
 			</li>
 			<li Class="PipeSystem.CompProperties_Resource">
@@ -73,6 +72,10 @@
 				<shortCircuitInRain>false</shortCircuitInRain>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AmbientSound">
+				<sound>ChemfuelFiredGenerator_Ambience</sound>
+				<disabledOnUnpowered>true</disabledOnUnpowered>
+			</li>
 		</comps>
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 		<designationCategory>BDP_Lizion</designationCategory>
@@ -143,7 +146,6 @@
 						<netCount>45</netCount>
 					</li>
 				</results>
-				<soundAmbient>ChemfuelFiredGenerator_Ambience</soundAmbient>
 				<notWorkingKey>BDP_CantRefine</notWorkingKey>
 			</li>
 			<li Class="PipeSystem.CompProperties_Resource">
@@ -155,6 +157,10 @@
 				<shortCircuitInRain>false</shortCircuitInRain>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AmbientSound">
+				<sound>ChemfuelFiredGenerator_Ambience</sound>
+				<disabledOnUnpowered>true</disabledOnUnpowered>
+			</li>
 		</comps>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>BDP_Lizion</designationCategory>

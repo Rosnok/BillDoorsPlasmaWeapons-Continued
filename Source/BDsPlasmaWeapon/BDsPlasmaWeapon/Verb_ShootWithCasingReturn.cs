@@ -124,7 +124,26 @@ namespace BDsPlasmaWeapon
                             }
                         }
                     }
-                    else if (!BDPMod.OverchargeDontReturnCasing || (compAmmo.CurrentAmmo != AmmoDefOf.Ammo_LizionCellOvercharged))
+
+                    bool shouldDropCasing = true;
+                    if (compAmmo.CurrentAmmo == AmmoDefOf.Ammo_LizionCellOvercharged && BDPMod.OverchargeDontReturnCasing)
+                    {
+                        shouldDropCasing = false;
+                    }
+                    else if (compAmmo.CurrentAmmo == AmmoDefOf.Ammo_LizionCellNormal && BDPMod.NormalDontReturnCasing)
+                    {
+                        shouldDropCasing = false;
+                    }
+                    else if (compAmmo.CurrentAmmo == AmmoDefOf.Ammo_LizionCellIncendiary && BDPMod.IncendiaryDontReturnCasing)
+                    {
+                        shouldDropCasing = false;
+                    }
+                    else if (compAmmo.CurrentAmmo == AmmoDefOf.Ammo_LizionCellInert && BDPMod.InertDontReturnCasing)
+                    {
+                        shouldDropCasing = false;
+                    }
+
+                    if (shouldDropCasing)
                     {
                         if (CasterIsPawn && ShooterPawn.Faction == Faction.OfPlayer)
                         {

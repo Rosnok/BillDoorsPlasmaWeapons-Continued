@@ -158,6 +158,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</verbProps>
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>
@@ -273,7 +276,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</verbProps>
-
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>
@@ -438,7 +443,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</verbProps>
-
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>
@@ -555,7 +562,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</verbProps>
-
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>
@@ -720,7 +729,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</verbProps>
-
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>
@@ -884,7 +895,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</verbProps>
-
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>
@@ -1069,7 +1082,9 @@
 						<canTargetLocations>true</canTargetLocations>
 					</targetParams>
 				</verbProps>
-
+				<mainWeaponLabel>Normal</mainWeaponLabel>
+				<secondaryWeaponLabel>Overload</secondaryWeaponLabel>
+				<description>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</description>
 				<mainCommandIcon>UI/Icons/FireModes/BDP_Overcharge_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/BDP_Overcharge_On</secondaryCommandIcon>
 			</li>

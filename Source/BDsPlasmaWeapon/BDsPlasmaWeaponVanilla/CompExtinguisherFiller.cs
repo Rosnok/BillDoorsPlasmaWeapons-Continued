@@ -6,7 +6,6 @@ using Verse;
 using System;
 using Verse.Sound;
 using Verse.AI;
-using System.Runtime.Remoting.Messaging;
 
 namespace BDsPlasmaWeaponVanilla
 {

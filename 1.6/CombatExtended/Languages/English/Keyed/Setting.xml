@@ -1,10 +1,21 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<BDP_OverchargeDontReturnCasing_Title>Overcharged cell non-recyclable</BDP_OverchargeDontReturnCasing_Title>
-	<BDP_OverchargeDontReturnCasing_Desc>If turned on, weapons nolonger returns empty cells when firing overcharged cells.</BDP_OverchargeDontReturnCasing_Desc>
-	<BDP_OverchargeDamageWeapon_Title>Overcharged cell damages weapon</BDP_OverchargeDamageWeapon_Title>
-	<BDP_OverchargeDamageWeapon_Desc>If turned on, weapons and turrets will take damage when firing overcharged cells</BDP_OverchargeDamageWeapon_Desc>
-	<BDP_Setting>Bill Door's Plasma Weapon</BDP_Setting>
+	<BDP_OverchargeDontReturnCasing_Title>Overcharged cells non-recyclable</BDP_OverchargeDontReturnCasing_Title>
+	<BDP_OverchargeDontReturnCasing_Desc>If turned on, weapons no longer returns empty cells when firing overcharged cells.</BDP_OverchargeDontReturnCasing_Desc>
+	
+	<BDP_NormalDontReturnCasing_Title>Normal cells non-recyclable</BDP_NormalDontReturnCasing_Title>
+	<BDP_NormalDontReturnCasing_Desc>If turned on, weapons no longer returns empty cells when firing normal cells.</BDP_NormalDontReturnCasing_Desc>
+	
+	<BDP_InertDontReturnCasing_Title>Inert cells non-recyclable</BDP_InertDontReturnCasing_Title>
+	<BDP_InertDontReturnCasing_Desc>If turned on, weapons no longer returns empty cells when firing inert cells.</BDP_InertDontReturnCasing_Desc>
+	
+	<BDP_IncendiaryDontReturnCasing_Title>Incendiary cells non-recyclable</BDP_IncendiaryDontReturnCasing_Title>
+	<BDP_IncendiaryDontReturnCasing_Desc>If turned on, weapons no longer returns empty cells when firing incendiary cells.</BDP_IncendiaryDontReturnCasing_Desc>
+	
+	<BDP_OverchargeDamageWeapon_Title>Overcharged cells damages weapon</BDP_OverchargeDamageWeapon_Title>
+	<BDP_OverchargeDamageWeapon_Desc>If turned on, weapons and turrets will take damage when firing overcharged cells.</BDP_OverchargeDamageWeapon_Desc>
+	
+	<BDP_Setting>Bill Door's Plasma Weapons</BDP_Setting>
 
 	<BDP_enableProjectileColoring_Title>Enable projectile coloring</BDP_enableProjectileColoring_Title>
 	<BDP_enableProjectileColoring_Desc>Colors projectile based on launcher's faction</BDP_enableProjectileColoring_Desc>
@@ -13,14 +24,14 @@
 	<BDP_useFactionColor_Title>Use faction color</BDP_useFactionColor_Title>
 	<BDP_useFactionColor_Desc>Use each faction's color as projectile color</BDP_useFactionColor_Desc>
 	<BDP_discoLightMode_Title>DISCO mode</BDP_discoLightMode_Title>
-	<BDP_discoLightMode_Desc>Turn battle field into a party of disco lights and confetti</BDP_discoLightMode_Desc>
+	<BDP_discoLightMode_Desc>Turn the battlefield into a party of disco lights and confetti</BDP_discoLightMode_Desc>
 
 	<BDP_SettingPlayer>Player faction</BDP_SettingPlayer>
-	<BDP_SettingPirate>Pirete faction</BDP_SettingPirate>
+	<BDP_SettingPirate>Pirate faction</BDP_SettingPirate>
 	<BDP_SettingEmpire>Empire</BDP_SettingEmpire>
 	<BDP_SettingMechanoid>Mechanoid faction</BDP_SettingMechanoid>
 	<BDP_SettingHostile>Hostile faction</BDP_SettingHostile>
-	<BDP_SettingOthers>Others faction</BDP_SettingOthers>
+	<BDP_SettingOthers>Other factions</BDP_SettingOthers>
 
 	<BDP_SettingRGB>RGB</BDP_SettingRGB>
 	<BDP_SettingHSV>HSV</BDP_SettingHSV>

@@ -8,7 +8,6 @@ using System;
 using Verse.AI;
 using Verse.Noise;
 using PipeSystem;
-using System.Runtime.Remoting.Messaging;
 using System.Diagnostics;
 using BillDoorsFramework;
 using RimWorld.Utility;

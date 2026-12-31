@@ -77,9 +77,9 @@
 					</targetParams>
 					<ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
 				</verbProps>
-				<mainWeaponLabel>BDP_FlammerHot</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_FlammerCold</secondaryWeaponLabel>
-				<description>BDP_FlammerDesc</description>
+				<mainWeaponLabel>Hot mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Cold mode</secondaryWeaponLabel>
+				<description>Turns the lizion energizer off to make this weapon act as a fire extinguisher, or turn it back on to make human barbecue.</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaFlamethrower_on</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaFlamethrower_off</secondaryCommandIcon>
 			</li>
@@ -241,7 +241,7 @@
 
 	<ThingDef ParentName="BaseHumanMakeableGun">
 		<defName>BDP_PlasmaCharger</defName>
-		<label>Lizion Plasma Charger</label>
+		<label>lizion plasma charger</label>
 		<description>An modified lizion plasma accelerator with dual fire modes. Not and never a republic standard issue weapon, the lizion tank backtank plug is also not present.</description>
 		<graphicData>
 			<texPath>Things/Weapons/BDP_PlasmaCharger</texPath>
@@ -318,9 +318,9 @@
 					<soundCastTail>GunTail_Heavy</soundCastTail>
 					<muzzleFlashScale>9</muzzleFlashScale>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_ChargerBurstMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_ChargerChargedMode</secondaryWeaponLabel>
-				<description>BDP_ChargerDesc</description>
+				<mainWeaponLabel>Burst mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Charge mode</secondaryWeaponLabel>
+				<description>Toggles between fast firing burst mode and hard hitting charge mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaWeapon_ChargerP</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaWeapon_ChargerS</secondaryCommandIcon>
 			</li>

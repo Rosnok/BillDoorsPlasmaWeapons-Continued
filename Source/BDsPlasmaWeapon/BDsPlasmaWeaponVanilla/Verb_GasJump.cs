@@ -2,7 +2,6 @@
 using RimWorld;
 using Verse;
 using System.Security.Cryptography;
-using System.Runtime.Remoting.Messaging;
 
 namespace BDsPlasmaWeaponVanilla
 {

@@ -2,7 +2,6 @@
 using CombatExtended;
 using RimWorld;
 using PipeSystem;
-using System.Runtime.Remoting.Messaging;
 using Verse.AI;
 
 namespace BDsPlasmaWeapon

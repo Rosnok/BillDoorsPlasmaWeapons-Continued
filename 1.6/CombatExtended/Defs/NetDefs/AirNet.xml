@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
-	<DesignatorDropdownGroupDef>
-		<defName>Group_BDP_Airpipe</defName>
-		<label>air pipes</label>
-	</DesignatorDropdownGroupDef>
 
 	<PipeSystem.PipeNetDef>
 		<defName>BDP_AirNetwork</defName>
@@ -20,7 +16,7 @@
 		</pipeDefs>
 		<designator>
 			<deconstructIconPath>Things/Building/BDP_AirPipe_Icon_Deconstruct</deconstructIconPath>
-			<designationCategoryDef>BDP_Lizion</designationCategoryDef>
+			<designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef>
 		</designator>
 		<overlayOptions>
 			<overlayColor>(35, 144, 190)</overlayColor>
@@ -46,7 +42,6 @@
 			</damageData>
 		</graphicData>
 		<uiIconPath>Things/Building/BDP_AirPipe_Icon</uiIconPath>
-		<designatorDropdown>Group_BDP_Airpipe</designatorDropdown>
 		<building>
 			<ai_chillDestination>false</ai_chillDestination>
 			<isInert>true</isInert>
@@ -64,7 +59,7 @@
 			<WorkToBuild>35</WorkToBuild>
 			<Flammability>1.0</Flammability>
 		</statBases>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
+		<drawStyleCategory>Conduits</drawStyleCategory>
 		<costList>
 			<Steel>1</Steel>
 		</costList>
@@ -90,7 +85,7 @@
 		<neverMultiSelect>true</neverMultiSelect>
 		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-		<designationCategory>BDP_Lizion</designationCategory>
+		<designationCategory>VCHE_PipeNetworks</designationCategory>
 		<constructEffect>ConstructMetal</constructEffect>
 		<clearBuildingArea>false</clearBuildingArea>
 		<researchPrerequisites>
@@ -112,9 +107,11 @@
 			<linkFlags>
 				<li>Custom10</li>
 			</linkFlags>
+			<damageData>
+				<rect>(0,0.35,1,0.3)</rect>
+			</damageData>
 		</graphicData>
 		<uiIconPath>Things/Building/BDP_AirPipe_Icon_Underground</uiIconPath>
-		<designatorDropdown>Group_BDP_Airpipe</designatorDropdown>
 		<building>
 			<ai_chillDestination>false</ai_chillDestination>
 			<isInert>true</isInert>
@@ -122,6 +119,10 @@
 			<blueprintGraphicData>
 				<texPath>Things/Building/BDP_AirPipe_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
+			<ai_neverTrashThis>true</ai_neverTrashThis>
+			<isTargetable>false</isTargetable>
+			<expandHomeArea>false</expandHomeArea>
+			<canBeDamagedByAttacks>false</canBeDamagedByAttacks>
 		</building>
 		<drawerType>MapMeshOnly</drawerType>
 		<altitudeLayer>Conduits</altitudeLayer>
@@ -132,7 +133,7 @@
 			<WorkToBuild>120</WorkToBuild>
 			<Flammability>0</Flammability>
 		</statBases>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
+		<drawStyleCategory>Conduits</drawStyleCategory>
 		<costList>
 			<Steel>4</Steel>
 		</costList>
@@ -158,7 +159,7 @@
 		<neverMultiSelect>true</neverMultiSelect>
 		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-		<designationCategory>BDP_Lizion</designationCategory>
+		<designationCategory>VCHE_PipeNetworks</designationCategory>
 		<constructEffect>ConstructMetal</constructEffect>
 		<clearBuildingArea>false</clearBuildingArea>
 		<researchPrerequisites>
@@ -357,9 +358,11 @@
 				<minGeneration>150</minGeneration>
 				<maxGeneration>1000</maxGeneration>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>ChemfuelFiredGenerator_Ambience</sound>
+			</li>
 		</comps>
 		<building>
-			<soundAmbient>GeothermalPlant_Ambience</soundAmbient>
 			<relatedBuildCommands>
 				<li>BDP_AirPipe</li>
 				<li>BDP_AirPipeUnderground</li>

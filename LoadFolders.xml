@@ -3,8 +3,15 @@
 	<v1.6>
 		<li>/</li>
 		<li IfModActive="CETeam.CombatExtendedGuns">CEguns</li>
-		<li IfModNotActive="CETeam.CombatExtended">1.5/Vanilla</li>
-		<li IfModActive="CETeam.CombatExtended">1.5/CombatExtended</li>
-		<li IfModActive="issaczhuang.muzzleflash">1.5/MuzzleFlash</li>
+		<li IfModNotActive="CETeam.CombatExtended">1.6/Vanilla</li>
+		<li IfModActive="CETeam.CombatExtended">1.6/CombatExtended</li>
+		<li IfModActive="issaczhuang.muzzleflash">1.6/MuzzleFlash</li>
 	</v1.6>
+	<v1.7>
+		<li>/</li>
+		<li IfModActive="CETeam.CombatExtendedGuns">CEguns</li>
+		<li IfModNotActive="CETeam.CombatExtended">1.7/Vanilla</li>
+		<li IfModActive="CETeam.CombatExtended">1.7/CombatExtended</li>
+		<li IfModActive="issaczhuang.muzzleflash">1.7/MuzzleFlash</li>
+	</v1.7>
 </loadFolders>

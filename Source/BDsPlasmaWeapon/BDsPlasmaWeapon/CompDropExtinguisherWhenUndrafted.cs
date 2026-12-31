@@ -7,7 +7,6 @@ using System;
 using Verse.Sound;
 using Verse.AI;
 using CombatExtended;
-using System.Runtime.Remoting.Messaging;
 using CombatExtended.Compatibility;
 using System.Linq;
 using System.Net.NetworkInformation;

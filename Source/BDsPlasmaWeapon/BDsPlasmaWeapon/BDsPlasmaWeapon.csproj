@@ -1,108 +1,31 @@
 <Project Sdk="Microsoft.NET.Sdk">
-
-	<PropertyGroup>
-		<TargetFramework>net48</TargetFramework>
-		<BaseOutputPath>..\..\..\1.5\CombatExtended\Assemblies\</BaseOutputPath>
-		<BaseIntermediateOutputPath />
-	</PropertyGroup>
-
-	<ItemGroup>
-		<Reference Include="0Harmony">
-		  <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\2009463077\1.5\Assemblies\0Harmony.dll</HintPath>
-		</Reference>
-		<Reference Include="Assembly-CSharp">
-		  <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
-		</Reference>
-		<Reference Include="BillDoorsFrameworkCE">
-		  <HintPath>..\..\..\..\Bill Doors' Framework\1.5\CombatExtended\Assemblies\BillDoorsFrameworkCE.dll</HintPath>
-		</Reference>
-		<Reference Include="BillDoorsFrameworkUtilities">
-		  <HintPath>..\..\..\..\Bill Doors' Framework\1.5\Assemblies\BillDoorsFrameworkUtilities.dll</HintPath>
-		</Reference>
-		<Reference Include="CombatExtended">
-		  <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\2890901044\Assemblies\CombatExtended.dll</HintPath>
-		</Reference>
-		<Reference Include="PipeSystem">
-		  <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\2023507013\1.6\Assemblies\PipeSystem.dll</HintPath>
-		</Reference>
-		<Reference Include="UnityEngine">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-		<Reference Include="UnityEngine.CoreModule">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-		<Reference Include="UnityEngine.IMGUIModule">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-		<Reference Include="UnityEngine.TextRenderingModule">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-		<Reference Include="UnityEngine.UI">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.UI.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-		<Reference Include="UnityEngine.UIModule">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.UIModule.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Core">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Data">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Drawing">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.IO.Compression.FileSystem">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Numerics">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Runtime.Serialization">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Xml">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Reference Update="System.Xml.Linq">
-	    <Private>False</Private>
-	  </Reference>
-	</ItemGroup>
-
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>BDsPlasmaWeapon</AssemblyName>
+    <RootNamespace>BDsPlasmaWeapon</RootNamespace>
+    <OutputPath>..\..\..\1.7\CombatExtended\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.11" ExcludeAssets="runtime" />
+    <Reference Include="BillDoorsFrameworkUtilities">
+      <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Mods\3642977893\1.7\Assemblies\BillDoorsFrameworkUtilities.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BillDoorsFrameworkCE">
+      <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Mods\3642977893\1.7\CombatExtended\Assemblies\BillDoorsFrameworkCE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CombatExtended">
+      <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Mods\2890901044\Assemblies\CombatExtended.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PipeSystem">
+      <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Mods\2023507013\1.7\Assemblies\PipeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
 </Project>

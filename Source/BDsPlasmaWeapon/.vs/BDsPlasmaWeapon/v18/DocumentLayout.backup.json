@@ -1,105 +1,108 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\",
+  "WorkspaceRootPath": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\comptankfeedweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\comptankfeedweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\comptankfeedweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\comptankfeedweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\comptankfeedweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\comptankfeedweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\complizioncooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\complizioncooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\complizioncooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\complizioncellfiller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\complizioncellfiller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BDsPlasmaWeaponVanilla||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\compspillwhendamagedwithheatpusher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compspillwhendamagedwithheatpusher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\bdsplasmaweapon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\bdsplasmaweapon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compcasingreturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compcasingreturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\ammodefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\ammodefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\bdsplasmaweapon.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\bdsplasmaweapon.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\bdsplasmaweapon.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compailizionweapondualmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\bdsplasmaweapon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\bdsplasmaweapon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\complizioncellfiller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\complizioncellfiller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\compspillwhendamagedwithheatpusher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compspillwhendamagedwithheatpusher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compatomzierlizion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compcasingreturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compcasingreturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\ammodefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\ammodefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compailizionweapondualmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compailizionweapondualmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compairintake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compairintake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compairintake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compprimitivegeyserextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\compprimitivegeyserextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\compprimitivegeyserextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\compairintake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\compairintake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compairintake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\compprimitivegeyserextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\compprimitivegeyserextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compprimitivegeyserextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\verb_gasjump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\verb_gasjump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\verb_gasjump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\verb_gasjump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\verb_gasjump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\verb_gasjump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\compdropextinguisherwhenundrafted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\gizmo_liziontankstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\gizmo_liziontankstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\gizmo_liziontankstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\bdsplasmaweaponvanilla\\lizionheatshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweaponvanilla\\lizionheatshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A82B8FCD-4F2E-40F3-A447-C9CFEFEE9DE1}|BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj|solutionrelative:bdsplasmaweaponvanilla\\lizionheatshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\bill doors\u0027 plasma weapons\\source\\bdsplasmaweapon\\bdsplasmaweapon\\lizionheatshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|c:\\users\\lance\\desktop\\rimworld experiments\\billdoorsplasmaweapons-interim1.6\\source\\bdsplasmaweapon\\bdsplasmaweapon\\lizionheatshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E332957C-ADC7-4C26-B1F7-7C10A73997E8}|BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj|solutionrelative:bdsplasmaweapon\\lizionheatshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -115,315 +118,338 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "CompLizionCooler.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCooler.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompLizionCooler.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCooler.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompLizionCooler.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAmwA0AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:49:52.121Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Setting.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Setting.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\Setting.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Setting.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\Setting.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAnwB4AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:45:52.34Z",
-              "EditorCaption": ""
+              "Title": "BDsPlasmaWeaponVanilla",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\BDsPlasmaWeaponVanilla.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-10T05:57:11.189Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CompTankFeedWeapon.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
-              "ViewState": "AgIAAPEAAAAAAAAAAAAuwNcAAAA4AAAAAAAAAA==",
+              "Title": "CompLizionCooler.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCooler.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompLizionCooler.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCooler.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompLizionCooler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwA0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:43:41.317Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-10T05:49:52.121Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CompDropExtinguisherWhenUndrafted.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
-              "ViewState": "AgIAAAsBAAAAAAAAAAAmwBcBAABkAAAAAAAAAA==",
+              "Title": "Setting.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Setting.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\Setting.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Setting.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\Setting.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAnwB4AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:38:57.707Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-10T05:45:52.34Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "CompTankFeedWeapon.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompTankFeedWeapon.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAEwAIBAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:43:41.317Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "CompLizionCellFiller.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCellFiller.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCellFiller.cs",
               "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompLizionCellFiller.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCellFiller.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompLizionCellFiller.cs",
               "RelativeToolTip": "BDsPlasmaWeapon\\CompLizionCellFiller.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAmwB0AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-06T02:38:52.195Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "CompTankFeedWeapon.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompTankFeedWeapon.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompTankFeedWeapon.cs",
               "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompTankFeedWeapon.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompTankFeedWeapon.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompTankFeedWeapon.cs",
               "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompTankFeedWeapon.cs",
-              "ViewState": "AgIAAKQAAAAAAAAAAAAEwK8AAABCAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAASwM4AAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-10T05:41:39.09Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CompSpillWhenDamagedWithHeatPusher.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
-              "ViewState": "AgIAAJgAAAAAAAAAAAAmwKQAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:48:23.554Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Setting.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Setting.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\Setting.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Setting.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\Setting.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAiwC0AAACRAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:46:03.438Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "CompAtomzierLizion.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAtomzierLizion.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompAtomzierLizion.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAtomzierLizion.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompAtomzierLizion.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwA0AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:57:46.749Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "BDsPlasmaWeapon",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+              "Title": "BDsPlasmaWeapon.csproj",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
               "RelativeDocumentMoniker": "BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
               "RelativeToolTip": "BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
               "ViewState": "AgIAAAQAAAAAAAAAAAAewBMAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-01-10T05:40:52.689Z",
-              "EditorCaption": ""
+              "OwnerCaption": "BDsPlasmaWeapon.csproj"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CompCasingReturn.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompCasingReturn.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompCasingReturn.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompCasingReturn.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompCasingReturn.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEYAAAAeAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "BDsPlasmaWeapon",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+              "RelativeToolTip": "BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T02:30:25.18Z",
+              "OwnerCaption": "BDsPlasmaWeapon"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CompDropExtinguisherWhenUndrafted.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompDropExtinguisherWhenUndrafted.cs",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAmwBcBAABkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:38:04.174Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-06T02:38:57.707Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CompSpillWhenDamagedWithHeatPusher.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompSpillWhenDamagedWithHeatPusher.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAmwKQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:48:23.554Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Setting.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Setting.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\Setting.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Setting.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\Setting.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwC0AAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:46:03.438Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "CompAtomzierLizion.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAmwCcAAAAUAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAtomzierLizion.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompAtomzierLizion.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAtomzierLizion.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompAtomzierLizion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwA0AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T03:04:58.288Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AmmoDefOf.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\AmmoDefOf.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\AmmoDefOf.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\AmmoDefOf.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\AmmoDefOf.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T05:37:52.796Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CompPrimitiveGeyserExtractor.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T03:03:25.092Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CompAirIntake.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAirIntake.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompAirIntake.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAirIntake.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompAirIntake.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:58:08.259Z"
+              "WhenOpened": "2026-01-06T02:57:46.749Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "BDsPlasmaWeapon",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
-              "RelativeToolTip": "BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-06T02:30:25.18Z",
-              "EditorCaption": ""
+              "Title": "CompCasingReturn.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompCasingReturn.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompCasingReturn.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompCasingReturn.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompCasingReturn.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:38:04.174Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CompAtomzierLizion.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompAtomzierLizion.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwCcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T03:04:58.288Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "CompAILizionWeaponDualMode.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBAAAAAJAAAAAAAAAA==",
+              "Title": "AmmoDefOf.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\AmmoDefOf.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\AmmoDefOf.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\AmmoDefOf.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\AmmoDefOf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T03:05:37.582Z"
+              "WhenOpened": "2026-01-10T05:37:52.796Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "CompAirIntake.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "CompPrimitiveGeyserExtractor.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompPrimitiveGeyserExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T03:04:55.335Z"
+              "WhenOpened": "2026-01-06T03:03:25.092Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CompAirIntake.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAirIntake.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompAirIntake.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAirIntake.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompAirIntake.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:58:08.259Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CompAILizionWeaponDualMode.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\CompAILizionWeaponDualMode.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T03:05:37.582Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "CompPrimitiveGeyserExtractor.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Title": "CompAirIntake.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompAirIntake.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:51:58.22Z"
+              "WhenOpened": "2026-01-06T03:04:55.335Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "Verb_GasJump.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAA4wFIAAAA6AAAAAAAAAA==",
+              "Title": "CompPrimitiveGeyserExtractor.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompPrimitiveGeyserExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:45:54.327Z"
+              "WhenOpened": "2026-01-06T02:51:58.22Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "Verb_GasJump.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Verb_GasJump.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\Verb_GasJump.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Verb_GasJump.cs",
-              "RelativeToolTip": "BDsPlasmaWeapon\\Verb_GasJump.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAcwD8AAABfAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\Verb_GasJump.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA4wFIAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:40:36.657Z"
+              "WhenOpened": "2026-01-06T02:45:54.327Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "CompDropExtinguisherWhenUndrafted.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
-              "ViewState": "AgIAAAQBAAAAAAAAAAAmwAsBAAANAAAAAAAAAA==",
+              "Title": "Verb_GasJump.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Verb_GasJump.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeapon\\Verb_GasJump.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\Verb_GasJump.cs",
+              "RelativeToolTip": "BDsPlasmaWeapon\\Verb_GasJump.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAcwD8AAABfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:44:56.401Z"
+              "WhenOpened": "2026-01-06T02:40:36.657Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
-              "Title": "Gizmo_LizionTankStatus.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCgAAAAnAAAAAAAAAA==",
+              "Title": "CompDropExtinguisherWhenUndrafted.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\CompDropExtinguisherWhenUndrafted.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAmwAsBAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:39:06.101Z"
+              "WhenOpened": "2026-01-06T02:44:56.401Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
-              "Title": "LizionHeatShield.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
-              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
-              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAmwHEAAAARAAAAAAAAAA==",
+              "Title": "Gizmo_LizionTankStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\Gizmo_LizionTankStatus.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:38:44.746Z"
+              "WhenOpened": "2026-01-06T02:39:06.101Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "LizionHeatShield.cs",
-              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\LizionHeatShield.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
+              "RelativeDocumentMoniker": "BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
+              "RelativeToolTip": "BDsPlasmaWeaponVanilla\\LizionHeatShield.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwHEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:38:44.746Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LizionHeatShield.cs",
+              "DocumentMoniker": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\LizionHeatShield.cs",
               "RelativeDocumentMoniker": "BDsPlasmaWeapon\\LizionHeatShield.cs",
-              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors\u0027 Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\LizionHeatShield.cs",
+              "ToolTip": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\LizionHeatShield.cs",
               "RelativeToolTip": "BDsPlasmaWeapon\\LizionHeatShield.cs",
               "ViewState": "AgIAAGMAAAAAAAAAAAAmwHUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T02:38:39.814Z"
+              "WhenOpened": "2026-01-06T02:38:39.814Z",
+              "OwnerCaption": "%2"
             }
           ]
         }

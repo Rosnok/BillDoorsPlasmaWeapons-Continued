@@ -1,9 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<DesignatorDropdownGroupDef>
-		<defName>Group_PlasmaTurrets</defName>
-		<label>plasma turrets</label>
-	</DesignatorDropdownGroupDef>
 
 	<!--==================== Dual turret =========================-->
 	<CombatExtended.AmmoSetDef>
@@ -42,7 +38,6 @@
 		<techLevel>Spacer</techLevel>
 		<fillPercent>0.85</fillPercent>
 		<description>Automatic turret equipped with two lizion plasma blasters.</description>
-		<designatorDropdown>Group_PlasmaTurrets</designatorDropdown>
 		<costList> <!--> 炮座造价：150钢铁40玻璃钢3零部件<-->
 			<Steel>290</Steel>
 			<Plasteel>120</Plasteel>
@@ -244,7 +239,6 @@
 		<defName>BDP_Turret_Plasmaheavy</defName>
 		<label>heavy lizion turret</label>
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
-		<designatorDropdown>Group_PlasmaTurrets</designatorDropdown>
 		<specialDisplayRadius>67.9</specialDisplayRadius>
 		<tradeability>None</tradeability>
 		<graphicData>
@@ -510,7 +504,6 @@
 			</li>
 		</comps>
 		<description>Automatic turret equipped with a lizion plasma machinegun.</description>
-		<designatorDropdown>Group_PlasmaTurrets</designatorDropdown>
 		<costList> <!-->炮座造价：55钢铁，5玻璃钢，1零部件<-->
 			<Steel>110</Steel>
 			<Plasteel>30</Plasteel>
@@ -661,7 +654,6 @@
 			</li>
 		</comps>
 		<description>Automatic turret equipped with a lizion plasma machinegun.</description>
-		<designatorDropdown>Group_PlasmaTurrets</designatorDropdown>
 		<costList>
 			<Steel>135</Steel>
 			<Plasteel>45</Plasteel>
@@ -813,7 +805,6 @@
 			</li>
 		</comps>
 		<description>Ship-board heavy plasma accelerator repurposed for ground use, does not include fire control and will need to be manually controlled directly or via some more advanced methods.\n\nAn AI persona core is required to maintain the plasma containment.</description>
-		<designatorDropdown>Group_PlasmaTurrets</designatorDropdown>
 		<costList>
 			<Plasteel>900</Plasteel>
 			<ComponentIndustrial>50</ComponentIndustrial>
@@ -1077,7 +1068,6 @@
 		<techLevel>Spacer</techLevel>
 		<fillPercent>0.85</fillPercent>
 		<description>A high power low velocity plasma accelerator meant to throw plasma balls in ballistic trajectory.</description>
-		<designatorDropdown>Group_PlasmaTurrets</designatorDropdown>
 		<costList>
 			<Steel>325</Steel>
 			<Plasteel>140</Plasteel>

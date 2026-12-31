@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "nmv7DjQwCeU=",
+  "dgSpecHash": "nW60llWglLw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\Bill Doors' Plasma Weapons\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Lance\\Desktop\\RIMWORLD EXPERIMENTS\\BillDoorsPlasmaWeapons-Interim1.6\\Source\\BDsPlasmaWeapon\\BDsPlasmaWeapon\\BDsPlasmaWeapon.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lance\\.nuget\\packages\\krafs.rimworld.ref\\1.7.5041\\krafs.rimworld.ref.1.7.5041.nupkg.sha512",
+    "C:\\Users\\Lance\\.nuget\\packages\\lib.harmony\\3.0.0-rc.11\\lib.harmony.3.0.0-rc.11.nupkg.sha512"
+  ],
   "logs": []
 }
