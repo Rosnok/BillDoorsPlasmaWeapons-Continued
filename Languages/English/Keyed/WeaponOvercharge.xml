@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<BDP_MainWeaponLabelVanilla>Normal</BDP_MainWeaponLabelVanilla>
+	<BDP_SecondaryWeaponLabelVanilla>Overload</BDP_SecondaryWeaponLabelVanilla>
+	<BDP_WeaponDescVanilla>When the weapon is at overload mode, the projectiles fired are more damaging and explode on impact. However this is at the cost of doubling lizion consumption and damaging the weapon.</BDP_WeaponDescVanilla>
+</LanguageData>
