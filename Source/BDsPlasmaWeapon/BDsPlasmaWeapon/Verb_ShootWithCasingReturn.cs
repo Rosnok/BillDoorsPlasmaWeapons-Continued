@@ -125,7 +125,7 @@ namespace BDsPlasmaWeapon
                         }
                     }
 
-                    bool shouldDropCasing = true;
+                    bool shouldDropCasing = compAmmo.UseAmmo;
                     if (compAmmo.CurrentAmmo == AmmoDefOf.Ammo_LizionCellOvercharged && BDPMod.OverchargeDontReturnCasing)
                     {
                         shouldDropCasing = false;

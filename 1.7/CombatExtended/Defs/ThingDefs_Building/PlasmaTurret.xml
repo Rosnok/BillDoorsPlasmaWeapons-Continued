@@ -67,7 +67,7 @@
 				<pipeNet>BDP_LizionNetwork</pipeNet>
 			</li>
 			<li>
-				<compClass>BillDoorsFramework.CompTurretFix</compClass>
+				<compClass>BDsPlasmaWeapon.CompTurretFixPlasma</compClass>
 			</li>
 		</comps>
 		<size>(2,2)</size>
@@ -197,9 +197,9 @@
 					<stopBurstWithoutLos>false</stopBurstWithoutLos>
 					<ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>
@@ -278,7 +278,7 @@
 				<pipeNet>BDP_LizionNetwork</pipeNet>
 			</li>
 			<li>
-				<compClass>BillDoorsFramework.CompTurretFix</compClass>
+				<compClass>BDsPlasmaWeapon.CompTurretFixPlasma</compClass>
 			</li>
 		</comps>
 		<description>Automatic turret equipped with a heavy lizion cannon.</description>
@@ -422,9 +422,9 @@
 					<stopBurstWithoutLos>false</stopBurstWithoutLos>
 					<ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>
@@ -500,7 +500,7 @@
 				<pipeNet>BDP_LizionNetwork</pipeNet>
 			</li>
 			<li>
-				<compClass>BillDoorsFramework.CompTurretFix</compClass>
+				<compClass>BDsPlasmaWeapon.CompTurretFixPlasma</compClass>
 			</li>
 		</comps>
 		<description>Automatic turret equipped with a lizion plasma machinegun.</description>
@@ -585,9 +585,9 @@
 					<recoilAmount>0.8</recoilAmount>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>
@@ -650,7 +650,7 @@
 				<pipeNet>BDP_LizionNetwork</pipeNet>
 			</li>
 			<li>
-				<compClass>BillDoorsFramework.CompTurretFix</compClass>
+				<compClass>BDsPlasmaWeapon.CompTurretFixPlasma</compClass>
 			</li>
 		</comps>
 		<description>Automatic turret equipped with a lizion plasma machinegun.</description>
@@ -739,9 +739,9 @@
 					<recoilAmount>0.8</recoilAmount>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>

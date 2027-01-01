@@ -28,6 +28,8 @@ namespace BDsPlasmaWeapon
 
         private bool IsAvailableForRecharge => (turret != null) && (turret.powerComp == null || turret.powerComp.PowerOn) && (compBreakdownable == null || !compBreakdownable.BrokenDown) && (compSecondaryAmmoUser != null && (compSecondaryAmmoUser.IsSecondaryAmmoSelected || !compSecondaryAmmoUser.CompAmmo.UseAmmo)) && PipeNet.Stored > 0;
 
+        public bool BlocksHandReload => compSecondaryAmmoUser != null && !compSecondaryAmmoUser.CompAmmo.UseAmmo && PipeNet != null && PipeNet.storages.Count > 0;
+
         public override void CompTick()
         {
             base.CompTick();

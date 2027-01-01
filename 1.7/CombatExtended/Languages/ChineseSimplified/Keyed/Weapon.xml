@@ -19,6 +19,7 @@
 	<BDP_TurretAmmoMode>单元模式</BDP_TurretAmmoMode>
 	<BDP_TurretPipeMode>管路模式</BDP_TurretPipeMode>
 	<BDP_TurretDesc>在消耗弹药弹药与消耗管路内气体的模式之间切换。</BDP_TurretDesc>
+	<PLA_NotInUse>未使用</PLA_NotInUse>
 
 	<BDP_GunOverchargeDamageChance>过载伤害概率</BDP_GunOverchargeDamageChance>
 	<BDP_GunOverchargeDamageChanceDesc>这把武器在过载模式下受到损伤的概率。</BDP_GunOverchargeDamageChanceDesc>

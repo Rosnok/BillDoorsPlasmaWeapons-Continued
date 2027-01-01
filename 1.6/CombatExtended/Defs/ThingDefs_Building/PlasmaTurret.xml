@@ -197,9 +197,9 @@
 					<stopBurstWithoutLos>false</stopBurstWithoutLos>
 					<ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>
@@ -422,9 +422,9 @@
 					<stopBurstWithoutLos>false</stopBurstWithoutLos>
 					<ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>
@@ -585,9 +585,9 @@
 					<recoilAmount>0.8</recoilAmount>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>
@@ -739,9 +739,9 @@
 					<recoilAmount>0.8</recoilAmount>
 					<muzzleFlashScale>12</muzzleFlashScale>
 				</secondaryVerb>
-				<mainWeaponLabel>BDP_TurretAmmoMode</mainWeaponLabel>
-				<secondaryWeaponLabel>BDP_TurretPipeMode</secondaryWeaponLabel>
-				<description>BDP_TurretDesc</description>
+				<mainWeaponLabel>Ammo mode</mainWeaponLabel>
+				<secondaryWeaponLabel>Pipe mode</secondaryWeaponLabel>
+				<description>switch between ammo mode and piped mode</description>
 				<mainCommandIcon>UI/Icons/FireModes/PlasmaTurret_Off</mainCommandIcon>
 				<secondaryCommandIcon>UI/Icons/FireModes/PlasmaTurret_On</secondaryCommandIcon>
 				<showSecondaryAmmoStat>false</showSecondaryAmmoStat>

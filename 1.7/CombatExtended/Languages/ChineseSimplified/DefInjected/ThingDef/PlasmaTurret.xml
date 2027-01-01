@@ -8,7 +8,9 @@
 
 	<BDP_PlasmaTurretGun.label>双联等离子炮</BDP_PlasmaTurretGun.label>
 	<BDP_PlasmaTurretGun.description>安装在炮塔上的一对速射等离子炮。</BDP_PlasmaTurretGun.description>
-	<BDP_PlasmaTurretGun.comps.1.description>BDP_TurretDesc</BDP_PlasmaTurretGun.comps.1.description>
+	<BDP_PlasmaTurretGun.comps.1.mainWeaponLabel>单元模式</BDP_PlasmaTurretGun.comps.1.mainWeaponLabel>
+	<BDP_PlasmaTurretGun.comps.1.secondaryWeaponLabel>管路模式</BDP_PlasmaTurretGun.comps.1.secondaryWeaponLabel>
+	<BDP_PlasmaTurretGun.comps.1.description>在消耗弹药弹药与消耗管路内气体的模式之间切换。</BDP_PlasmaTurretGun.comps.1.description>
 
 
 	<!-- Heavy turret -->
@@ -18,7 +20,9 @@
 
 	<BDP_PlasmaTurretGunHeavy.label>重型等离子炮</BDP_PlasmaTurretGunHeavy.label>
 	<BDP_PlasmaTurretGunHeavy.description>安装在炮塔上的一门等离子重炮。</BDP_PlasmaTurretGunHeavy.description>
-	<BDP_PlasmaTurretGunHeavy.comps.1.description>BDP_TurretDesc</BDP_PlasmaTurretGunHeavy.comps.1.description>
+	<BDP_PlasmaTurretGunHeavy.comps.1.mainWeaponLabel>单元模式</BDP_PlasmaTurretGunHeavy.comps.1.mainWeaponLabel>
+	<BDP_PlasmaTurretGunHeavy.comps.1.secondaryWeaponLabel>管路模式</BDP_PlasmaTurretGunHeavy.comps.1.secondaryWeaponLabel>
+	<BDP_PlasmaTurretGunHeavy.comps.1.description>在消耗弹药弹药与消耗管路内气体的模式之间切换。</BDP_PlasmaTurretGunHeavy.comps.1.description>
 
 
 	<!-- Small turret -->
@@ -28,7 +32,9 @@
 
 	<BDP_PlasmaTurretGunSmall.label>等离子机枪</BDP_PlasmaTurretGunSmall.label>
 	<BDP_PlasmaTurretGunSmall.description>安装在三脚架上的一架等离子机枪。</BDP_PlasmaTurretGunSmall.description>
-	<BDP_PlasmaTurretGunSmall.comps.1.description>BDP_TurretDesc</BDP_PlasmaTurretGunSmall.comps.1.description>
+	<BDP_PlasmaTurretGunSmall.comps.1.mainWeaponLabel>单元模式</BDP_PlasmaTurretGunSmall.comps.1.mainWeaponLabel>
+	<BDP_PlasmaTurretGunSmall.comps.1.secondaryWeaponLabel>管路模式</BDP_PlasmaTurretGunSmall.comps.1.secondaryWeaponLabel>
+	<BDP_PlasmaTurretGunSmall.comps.1.description>在消耗弹药弹药与消耗管路内气体的模式之间切换。</BDP_PlasmaTurretGunSmall.comps.1.description>
 
 	<BDP_Turret_PlasmaSmallManned.label>人操固定等离子机枪</BDP_Turret_PlasmaSmallManned.label>
 	<BDP_Turret_PlasmaSmallManned.description>安装了一架等离子机枪的三脚架，但是不包含自动瞄准设备，需要人员操控。</BDP_Turret_PlasmaSmallManned.description>
