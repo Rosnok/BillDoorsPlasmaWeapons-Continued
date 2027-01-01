@@ -8,6 +8,7 @@ using Verse;
 
 namespace BDsPlasmaWeapon
 {
+    [StaticConstructorOnStartup]
     public class CompLizionCellFiller : CompResourceTrader
     {
         public CompProperties_LizionCellFiller Props

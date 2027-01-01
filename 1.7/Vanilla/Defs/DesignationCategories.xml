@@ -9,4 +9,13 @@
 			<li>Designator_Deconstruct</li>
 		</specialDesignatorClasses>
 	</DesignationCategoryDef>
+	<DesignationCategoryDef>
+		<defName>VCHE_PipeNetworks</defName>
+		<label>pipe networks</label>
+		<order>350</order>
+		<specialDesignatorClasses>
+			<li>Designator_Cancel</li>
+			<li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+	</DesignationCategoryDef>
 </Defs>

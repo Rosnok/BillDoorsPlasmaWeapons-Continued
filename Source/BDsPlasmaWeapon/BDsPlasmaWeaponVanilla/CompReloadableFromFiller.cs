@@ -188,7 +188,10 @@ namespace BDsPlasmaWeaponVanilla
         {
             base.PostExposeData();
             Scribe_Values.Look(ref RemainingCharges, "remainingCharges", -999);
-            Scribe_Deep.Look(ref verbTracker, "verbTracker", this);
+            if (EquipmentSource == null)
+            {
+                Scribe_Deep.Look(ref verbTracker, "verbTracker", this);
+            }
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {

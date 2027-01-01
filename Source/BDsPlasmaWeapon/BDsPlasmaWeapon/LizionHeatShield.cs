@@ -197,12 +197,6 @@ namespace BDsPlasmaWeapon
 
         public override bool CheckPreAbsorbDamage(DamageInfo dinfo)
         {
-            Log.Message(dinfo.ToString());
-            if (dinfo.Def.armorCategory != null)
-            {
-                Log.Message(dinfo.Def.armorCategory.ToString());
-            }
-
             if (currentMode && dinfo.Def.armorCategory == DamageArmorCategoryDefOf.Heat && compReloadableFromFiller != null && dinfo.Def != DamageDefOf.LizionExplosion)
             {
                 float damageCache = dinfo.Amount;

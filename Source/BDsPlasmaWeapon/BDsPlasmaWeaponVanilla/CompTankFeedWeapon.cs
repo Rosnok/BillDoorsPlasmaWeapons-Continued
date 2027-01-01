@@ -19,9 +19,28 @@ namespace BDsPlasmaWeaponVanilla
             }
         }
 
-        public CompReloadableFromFiller compReloadableFromFiller;
+        private CompReloadableFromFiller linkedTank;
 
-        CompReloadableFromFiller compWeaponTank;
+        private bool relinkTank;
+
+        public CompReloadableFromFiller compReloadableFromFiller
+        {
+            get
+            {
+                if (relinkTank && CasterPawn != null)
+                {
+                    relinkTank = false;
+                    searchTank(1, false);
+                }
+                return linkedTank;
+            }
+            set
+            {
+                linkedTank = value;
+            }
+        }
+
+        CompReloadableFromFiller compWeaponTank => parent.TryGetComp<CompReloadableFromFiller>();
 
         public override void PostPostMake()
         {
@@ -33,7 +52,15 @@ namespace BDsPlasmaWeaponVanilla
         {
             base.PostSpawnSetup(respawningAfterLoad);
             searchTank(1, false);
-            compWeaponTank = parent.TryGetComp<CompReloadableFromFiller>();
+        }
+
+        public override void PostExposeData()
+        {
+            base.PostExposeData();
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                relinkTank = true;
+            }
         }
 
         public override void Notify_Equipped(Pawn pawn)
@@ -69,6 +96,7 @@ namespace BDsPlasmaWeaponVanilla
         public override void Notify_Unequipped(Pawn pawn)
         {
             base.Notify_Unequipped(pawn);
+            relinkTank = false;
             compReloadableFromFiller = null;
         }
 

@@ -26,14 +26,15 @@ namespace BDsPlasmaWeapon
             }
         }
 
-        private bool IsAvailableForRecharge => (turret != null) && (turret.powerComp == null || turret.powerComp.PowerOn) && (compBreakdownable == null || !compBreakdownable.BrokenDown) && (compSecondaryAmmoUser != null && compSecondaryAmmoUser.IsSecondaryAmmoSelected) && PipeNet.Stored > 0;
+        private bool IsAvailableForRecharge => (turret != null) && (turret.powerComp == null || turret.powerComp.PowerOn) && (compBreakdownable == null || !compBreakdownable.BrokenDown) && (compSecondaryAmmoUser != null && (compSecondaryAmmoUser.IsSecondaryAmmoSelected || !compSecondaryAmmoUser.CompAmmo.UseAmmo)) && PipeNet.Stored > 0;
 
         public override void CompTick()
         {
             base.CompTick();
             if (IsAvailableForRecharge)
             {
-                int ammoDifference = compSecondaryAmmoUser.SecondaryAmmoSetData.magazineSize - compSecondaryAmmoUser.CompAmmo.CurMagCount;
+                int magazineSize = compSecondaryAmmoUser.IsSecondaryAmmoSelected ? compSecondaryAmmoUser.SecondaryAmmoSetData.magazineSize : compSecondaryAmmoUser.CompAmmo.MagSize;
+                int ammoDifference = magazineSize - compSecondaryAmmoUser.CompAmmo.CurMagCount;
                 if (ammoDifference > 0)
                 {
                     int stored = (int)PipeNet.CurrentStored();
