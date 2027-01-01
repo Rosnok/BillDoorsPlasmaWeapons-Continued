@@ -53,3 +53,10 @@ namespace BDsPlasmaWeaponVanilla
         }
     }
 }
+
+namespace BDsPlasmaWeapon
+{
+    public class Setting : BDsPlasmaWeaponVanilla.Setting
+    {
+    }
+}
